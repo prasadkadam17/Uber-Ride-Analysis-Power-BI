@@ -8,7 +8,7 @@ This project presents ride data in a visual dashboard to help explore booking pa
 
 ## Dashboard preview
 
-The following screenshots show the dashboard pages:
+The following four screenshots show the dashboard pages:
 
 ![Dashboard screenshot 1](./Screenshot%202026-12-04%20113002.png)
 
@@ -17,8 +17,6 @@ The following screenshots show the dashboard pages:
 ![Dashboard screenshot 3](./Screenshot%202026-12-04%20113127.png)
 
 ![Dashboard screenshot 4](./Screenshot%202026-12-04%20113149.png)
-
-![Dashboard screenshot 5](./Screenshot%202026-12-04%20113127.png)
 
 ## Tools and technologies
 
